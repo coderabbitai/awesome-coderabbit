@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
-# https://coderabbit.ai/docs/get-started/customize-coderabbit
+# https://docs.coderabbit.ai/configuration/file
 
 language: "ja"
 early_access: true
