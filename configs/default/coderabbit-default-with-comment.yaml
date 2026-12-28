@@ -97,6 +97,10 @@ reviews:
   # default: false
   auto_assign_reviewers: false
 
+  # Post a fortune message while the review is running.
+  # default: true
+  in_progress_fortune: true
+
   # Generate a poem in the walkthrough comment.
   # default: true
   poem: true
@@ -158,7 +162,7 @@ reviews:
       rule_dirs: []
       # List of utils directories.
       # default: []
-      utils_dirs: []
+      util_dirs: []
       # Use ast-grep essentials package.
       # default: true
       essential_rules: true
@@ -189,9 +193,6 @@ reviews:
       # Enable GitHub Checks | Enable integration, defaults to true | Enable GitHub Checks integration.
       # default: true
       enabled: true
-      # Time in milliseconds to wait for all GitHub Checks to conclude. >= 0 and <= 300000
-      # default: 90000
-      timeout_ms: 90000
 
     # LanguageTool is a style and grammar checker for 30+ languages.
     languagetool:
@@ -363,6 +364,10 @@ reviews:
       enabled: true
 
 chat:
+  # Generate art in chat responses (ASCII or emoji).
+  # default: true
+  art: true
+
   # Enable the bot to reply automatically without requiring the user to tag it.
   auto_reply: true
   integrations:
