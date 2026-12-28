@@ -16,7 +16,6 @@ reviews:
       essential_rules: true
     github-checks:
       enabled: true
-      timeout_ms: 90000
     ruff:
       enabled: false
     shellcheck:

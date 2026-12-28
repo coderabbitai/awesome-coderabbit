@@ -4,41 +4,7 @@ language: en
 early_access: true
 enable_free_tier: true
 reviews:
-  enabled: true
   profile: chill
-  instructions: >-
-    # Code Review Instructions
-
-    - Ensure the code follows best practices and coding standards.
-    - For **Python** code, follow
-      [PEP 20](https://www.python.org/dev/peps/pep-0020/) and
-      [CEP-8](https://gist.github.com/reactive-firewall/b7ee98df9e636a51806e62ef9c4ab161)
-      standards.
-    - For **BASH** and **Shellscript** code, follow
-      [Pure BASH Bible](https://github.com/dylanaraps/pure-bash-bible) and
-      [CEP-5](https://gist.github.com/reactive-firewall/3d2bd3cf37f87974df6f7bee31a05a89)
-      standards.
-    - Check all **BASH** files start with an
-      [extensive disclaimer](https://gist.github.com/reactive-firewall/866b42d175ae3ebefcb2a5878b30ea17).
-    - Check for security vulnerabilities and potential issues.
-    - Ensure the code follows the **DRY, AHA, and SOLID** principles.
-
-    # Documentation Review Instructions
-    - Verify that documentation and comments are clear and comprehensive.
-    - Verify that documentation and comments are free of spelling mistakes.
-    - Verify that technical documentation includes a "References" section at
-      the end of documentation, using the same format as actual RFCs, with
-      both "Normative References" and "Informative References".
-
-    # Test Code Review Instructions
-    - Ensure that test code is automated, comprehensive, and follows testing best practices.
-    - Verify that all critical functionality is covered by tests.
-    - Ensure that test code follow
-      [CEP-8](https://gist.github.com/reactive-firewall/d840ee9990e65f302ce2a8d78ebe73f6)
-
-    # Misc.
-    - Confirm that the code meets the project's requirements and objectives.
-    - Confirm that copyright years are up-to date whenever a file is changed.
   request_changes_workflow: true
   high_level_summary: true
   high_level_summary_placeholder: '@coderabbitai summary'
@@ -71,6 +37,40 @@ reviews:
         code's compliance with the PEP-8 standard.
   path_filters: ['!*.xc*/**', '!node_modules/**', '!dist/**', '!build/**', '!.git/**', '!venv/**', '!__pycache__/**']
   path_instructions:
+    - path: '**/*'
+      instructions: >-
+        # Code Review Instructions
+
+        - Ensure the code follows best practices and coding standards.
+        - For **Python** code, follow
+          [PEP 20](https://www.python.org/dev/peps/pep-0020/) and
+          [CEP-8](https://gist.github.com/reactive-firewall/b7ee98df9e636a51806e62ef9c4ab161)
+          standards.
+        - For **BASH** and **Shellscript** code, follow
+          [Pure BASH Bible](https://github.com/dylanaraps/pure-bash-bible) and
+          [CEP-5](https://gist.github.com/reactive-firewall/3d2bd3cf37f87974df6f7bee31a05a89)
+          standards.
+        - Check all **BASH** files start with an
+          [extensive disclaimer](https://gist.github.com/reactive-firewall/866b42d175ae3ebefcb2a5878b30ea17).
+        - Check for security vulnerabilities and potential issues.
+        - Ensure the code follows the **DRY, AHA, and SOLID** principles.
+
+        # Documentation Review Instructions
+        - Verify that documentation and comments are clear and comprehensive.
+        - Verify that documentation and comments are free of spelling mistakes.
+        - Verify that technical documentation includes a "References" section at
+          the end of documentation, using the same format as actual RFCs, with
+          both "Normative References" and "Informative References".
+
+        # Test Code Review Instructions
+        - Ensure that test code is automated, comprehensive, and follows testing best practices.
+        - Verify that all critical functionality is covered by tests.
+        - Ensure that test code follow
+          [CEP-8](https://gist.github.com/reactive-firewall/d840ee9990e65f302ce2a8d78ebe73f6)
+
+        # Misc.
+        - Confirm that the code meets the project's requirements and objectives.
+        - Confirm that copyright years are up-to date whenever a file is changed.
     - path: README.md
       instructions: >-
         1. Consider the file 'README.md' the overview/introduction of the project.
@@ -158,57 +158,25 @@ reviews:
   tools:
     languagetool:
       enabled: true
-      language: en-US
-      configuration:
-        level: picky
-        mother_tongue: en
-        dictionary:
-          - 'reactive-firewall'
-          - 'CEP-9'
-          - 'CEP-8'
-          - 'CEP-7'
-          - 'CEP-5'
-          - 'Shellscript'
-          - 'bash'
-        disabled_rules:
-          - EN_QUOTES
-          - CONSECUTIVE_SPACES
-        enabled_rules:
-          - STYLE
-          - EN_CONTRACTION_SPELLING
-          - EN_WORD_COHERENCY
-          - IT_IS_OBVIOUS
-          - TWELFTH_OF_NEVER
-          - OXFORD_SPELLING
-          - PASSIVE_VOICE
+      level: picky
+      disabled_rules:
+        - EN_QUOTES
+        - CONSECUTIVE_SPACES
+      enabled_rules:
+        - STYLE
+        - EN_CONTRACTION_SPELLING
+        - EN_WORD_COHERENCY
+        - IT_IS_OBVIOUS
+        - TWELFTH_OF_NEVER
+        - OXFORD_SPELLING
+        - PASSIVE_VOICE
     shellcheck:
       enabled: true
     ruff:
       enabled: true
-      configuration:
-        extend_select:
-          - E  # Pycodestyle errors (style issues)
-          - F  # PyFlakes codes (logical errors)
-          - W  # Pycodestyle warnings
-          - N  # PEP 8 naming conventions
-        ignore:
-          - W191
-          - W391
-          - E117
-          - D208
-        line_length: 100
-        dummy_variable_rgx: '^(_.*|junk|extra)$'  # Variables starting with '_' or named 'junk' or 'extras', are considered dummy variables
-        external:
-          flake8-blind-except: {}
-          flake8-docstrings: {}
-          flake8-comprehensions: {}
-          flake8-debugger: {}
-          flake8-eradicate: {}
-          # Include other Flake8 plugins as needed
     markdownlint:
       enabled: true
     yamllint:
       enabled: true
-      configuration_file: ".yamllint.conf"
 chat:
   auto_reply: true
