@@ -71,7 +71,6 @@ reviews:
       enabled: true
     github-checks:
       enabled: true
-      timeout_ms: 90000
     languagetool:
       enabled: true
       enabled_only: false
