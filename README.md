@@ -23,7 +23,7 @@ This curated list covers the best resources, tutorials, and community content re
 - [Documentation](https://docs.coderabbit.ai) - Comprehensive docs covering all aspects of CodeRabbit.
 - [Blog](https://www.coderabbit.ai/blog) - Official blog featuring updates, tutorials, and best practices.
 - [FAQ](https://www.coderabbit.ai/faq) - Frequently asked questions about CodeRabbit.
-- [GitHub Repository](https://github.com/coderabbitai/ai-pr-reviewer) - Official AI PR Reviewer repository.
+- [GitHub Organization](https://github.com/coderabbitai) - Official CodeRabbit repositories.
 - [LinkedIn](https://www.linkedin.com/company/coderabbitai/) - Official LinkedIn presence.
 - [Twitter](https://x.com/coderabbitai) - Official Twitter/X account.
 - [YouTube Channel](https://www.youtube.com/@CodeRabbitAI) - Official YouTube channel with tutorials and updates.
@@ -35,7 +35,7 @@ This curated list covers the best resources, tutorials, and community content re
 
 ## API Reference
 
-- [OpenAPI Documentation](https://docs.coderabbit.ai/api-reference/) - Complete Swagger documentation for CodeRabbit's REST API endpoints.
+- [OpenAPI Documentation](https://docs.coderabbit.ai/api) - Complete Swagger documentation for CodeRabbit's REST API endpoints.
 
 ## Configuration Examples
 
@@ -144,5 +144,4 @@ individual checks without replacing existing repository configuration.
 - [Permify](https://github.com/Permify/permify) - Authorization service & policy engine [Example Review](https://github.com/Permify/permify/pull/1754).
 - [Pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast [Example Review](https://github.com/PipedreamHQ/pipedream/pull/14498).
 - [Plane](https://github.com/makeplane/plane) - Open-source project management tool [Example Review](https://github.com/makeplane/plane/pull/5933).
-- [Unkey](https://github.com/unkeyed/unkey) - API key management solution [Example Review](https://github.com/unkeyed/unkey/pull/2639).
 - [UploadThing](https://github.com/pingdotgg/uploadthing) - File upload solution for modern web [Example Review](https://github.com/pingdotgg/uploadthing/pull/1038).
